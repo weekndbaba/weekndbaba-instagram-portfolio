@@ -1,0 +1,37 @@
+.gradient-background {
+  background-color: #FBFBFB;
+}
+
+.profile-image{
+  border-radius:50px;
+  box-shadow:0px 4px 20px rgba(0,0,0,0.2);
+}
+
+
+.custom-btn{
+    border:2px solid #A0B3C5;
+    color:#2585df;
+    background-color:transparent;
+}
+
+.custom-btn:hover{
+    background-color:red;
+    color:white;
+}
+
+a{
+  font-size: 1rem;;
+}
+
+
+.icon-square {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+}
+
+.profile-img {
+  border-radius: 50%;
+  height: 100px;
+}
+
